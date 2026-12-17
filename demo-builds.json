@@ -1,0 +1,7 @@
+[
+  { "name": "Design system", "seconds": 28, "status": "Passed" },
+  { "name": "Admin console", "seconds": 54, "status": "Passed" },
+  { "name": "Checkout", "seconds": 16, "status": "Failed" },
+  { "name": "Help center", "seconds": 33, "status": "Passed" },
+  { "name": "Analytics", "seconds": 47, "status": "Failed" }
+]
